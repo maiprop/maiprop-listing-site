@@ -248,7 +248,7 @@
     "@commitlint/cli": "^20.5.3",
     "@commitlint/config-conventional": "^20.5.3",
     "@eslint/js": "^9.32.0",
-    "@lhci/cli": "^0.15.1",
+    "@lhci/cli": "^0.17.0",
     "@playwright/test": "^1.61.1",
     "@remotion/google-fonts": "^4.0.471",
     "@remotion/transitions": "^4.0.474",
